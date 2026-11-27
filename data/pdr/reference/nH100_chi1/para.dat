@@ -1,0 +1,16 @@
+ionRate = 2.0000e-16
+nH = 1.0000e+02
+xC = 1.6000e-04
+xO = 3.2000e-04
+xHe = 1.0000e-01
+NCO = 1.7611e+18
+Leff_CO_max = 3.0000e+20
+reltol = 1.0000e-07
+tolfac = 1.5000e+00
+tmin = 3.1600e+12
+nH = 1.0000e+02
+chi = 1.0000e+00
+ngrid = 1000
+NH_min = 1.0000e+17  (Av=5.35e-05)
+NH_total = 1.8700e+22  (Av=10)
+islogNH = 1

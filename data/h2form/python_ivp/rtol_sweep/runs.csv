@@ -1,0 +1,13 @@
+rtol,atol,status,nfev,message
+1e-1,1e-20,0,218,The solver successfully reached the end of the integration interval.
+1e-2,1e-20,0,218,The solver successfully reached the end of the integration interval.
+1e-3,1e-20,0,218,The solver successfully reached the end of the integration interval.
+1e-4,1e-20,0,266,The solver successfully reached the end of the integration interval.
+1e-5,1e-20,0,332,The solver successfully reached the end of the integration interval.
+1e-6,1e-20,0,446,The solver successfully reached the end of the integration interval.
+1e-7,1e-20,0,614,The solver successfully reached the end of the integration interval.
+1e-8,1e-20,0,890,The solver successfully reached the end of the integration interval.
+1e-9,1e-20,0,1322,The solver successfully reached the end of the integration interval.
+1e-10,1e-20,0,2000,The solver successfully reached the end of the integration interval.
+1e-11,1e-20,0,3080,The solver successfully reached the end of the integration interval.
+1e-12,1e-20,0,4790,The solver successfully reached the end of the integration interval.
